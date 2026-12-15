@@ -1,4 +1,4 @@
-# Hi, I'm James Kelechi 👋
+# Hi, I'm Iheaka James Kelechi 👋
 
 ### Aspiring Full-Stack Web Developer | Electrical & Electronics Engineering Graduate
 
